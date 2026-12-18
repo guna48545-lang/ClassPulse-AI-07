@@ -1,0 +1,6 @@
+{
+  "name": "ClassPulse AI",
+  "description": "Privacy-preserving, offline-capable multimodal AI classroom intelligence platform for automated attendance tracking, engagement analytics, and AI teaching recommendations.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
